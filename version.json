@@ -1,18 +1,18 @@
 {
- "build": 202612200515,
+ "build": 202612200520,
  "mac": {
   "file": "mac.pck",
-  "size": 6948304,
-  "sha256": "cb74f182cead575c52d4a2b7058591d170a127ced7ab940fe40fa67b4dfa8118"
+  "size": 7544736,
+  "sha256": "6db9889489defdd53eca1a7856acaf8a827b1f3146270cf1aa27af742e2058fe"
  },
  "windows": {
   "file": "windows.pck",
-  "size": 6948304,
-  "sha256": "cb74f182cead575c52d4a2b7058591d170a127ced7ab940fe40fa67b4dfa8118"
+  "size": 7544736,
+  "sha256": "6db9889489defdd53eca1a7856acaf8a827b1f3146270cf1aa27af742e2058fe"
  },
  "linux": {
   "file": "mac.pck",
-  "size": 6948304,
-  "sha256": "cb74f182cead575c52d4a2b7058591d170a127ced7ab940fe40fa67b4dfa8118"
+  "size": 7544736,
+  "sha256": "6db9889489defdd53eca1a7856acaf8a827b1f3146270cf1aa27af742e2058fe"
  }
 }
